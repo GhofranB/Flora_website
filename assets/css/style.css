@@ -1,0 +1,552 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+    display: flex;
+}
+
+/* =============================== Header =============================== */
+header {
+    max-width: 100vw;
+    min-height: 100vh;
+    background-image: url('./../img/background.png');
+    background-repeat: no-repeat;
+    background-color: #EFF8FF;
+
+}
+
+header nav {
+    height: 90px;
+    width: 100%;
+    padding: 0 70px;
+    position: fixed;
+    top: 0px;
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    background-color: #EFF8FF;
+    z-index: 2;
+
+}
+
+header nav ul {
+    gap: 30px;
+
+}
+
+header nav ul a {
+    color: #222222;
+    font-weight: 500;
+}
+
+header nav ul a:hover{
+    background-color: #025595;
+    padding: 10px;
+    border-radius: 5PX;
+} 
+header nav .login {
+    height: 38px;
+    width: 135px;
+    text-decoration: none;
+    border-radius: 6px;
+    background-color: #025595;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #F5F5F5;
+    font-size: 14px;
+}
+
+header nav .btn {
+    font-size: 100px;
+    color: #025595;
+    display: none;
+}
+
+.hero {
+    padding: 120px 70px 0 70px;
+    color: #222222;
+    display: flex;
+    flex-direction: column;
+}
+
+.hero h1 {
+    max-width: 549px;
+    font-weight: 700;
+    font-size: 60px;
+    line-height: 80px;
+}
+
+.hero p {
+    margin: 20px 0 50px 0;
+    max-width: 423px;
+    line-height: 26px;
+    color: #22222280;
+}
+
+.hero .container {
+    display: flex;
+    min-height: 100px;
+    max-width: 866px;
+    justify-content: space-between;
+    background-color: #FFFFFFCC;
+    border-radius: 16px;
+
+}
+
+.hero .container .card {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.hero .container .card .left {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0255954f;
+    border-radius: 50%;
+}
+
+.hero .container .card .right {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.hero .container .card .right h1 {
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+}
+
+.hero .container .card .right input {
+    line-height: 24px;
+    border: none;
+    background: none;
+}
+
+main {
+    padding-top: 5.875rem;
+    display: flex;
+    flex-direction: column;
+    gap: 94px;
+    color: #222222;
+}
+
+/* ================================ How-It-Work ============================= */
+
+main .HowItWorks {
+    padding: 0 4.375rem;
+}
+
+main h1 {
+    font-size: 2.4375rem;
+    font-weight: 700;
+    line-height: 100%;
+}
+
+main p {
+    color: #22222280;
+    margin-top: 5px;
+    margin-bottom: 56px;
+    line-height: 24px;
+}
+
+main .HowItWorks .container {
+    display: flex;
+}
+
+main .HowItWorks .container .card {
+    width: 360px;
+    padding: 40px;
+    
+}
+main .HowItWorks .container .card svg{
+color: #025595;  
+}
+main .HowItWorks .container .card h1 {
+    font-size: 1.375rem;
+    font-weight: 600;
+    line-height: 100%;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+
+main .HowItWorks .container .card:hover{
+    background-color: #025595;
+    color: #FFFFFF;
+    border-radius: 15px;
+}
+
+main .HowItWorks .container .card:hover p {
+    color: #FFFFFF;
+}
+
+/* ================================ Find Dream Home ========================= */
+
+main .HouseImg .def {
+    padding: 0 4.375rem;
+}
+
+main .HouseImg .content {
+
+    position: relative;
+    display: flex;
+    justify-content: flex-end;
+}
+
+main .HouseImg .content img {
+    max-width: 86%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+
+main .HouseImg .content .details {
+    width: 360px;
+    height: 312px;
+    background-color: #FFFFFFE5;
+    padding: 30px 10px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 6px;
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+main .HouseImg .content .details p {
+    color: #222222;
+}
+
+main .HouseImg .content .details .photos {
+    display: flex;
+    gap: 20px;
+}
+
+main .HouseImg .content .details .photos .photo {
+    display: flex;
+    gap: 10px;
+}
+
+main .HouseImg .content .details .photos .photo img {
+    width: 27px;
+    height: 27px;
+}
+
+main .HouseImg .content .details .loc {
+    display: flex;
+    height: 40px;
+    gap: 16px;
+}
+
+main .HouseImg .content .details .loc img {
+    margin-top: 5px;
+    width: 24px;
+    height: 24px;
+}
+
+main .HouseImg .content .details .loc p {
+    width: 259px;
+    line-height: 20px;
+    font-size: 14px;
+}
+
+/* ============================= Most Trending =========================== */
+main .MostTrending {
+    padding: 0 4.375rem;
+}
+
+main .MostTrending .container {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+main .MostTrending .container .card {
+
+    height: 447px;
+    padding: 20px;
+    border: 1px solid #58505048;
+    border-radius: 12px;
+}
+
+main .MostTrending .container .card img {
+    border-radius: 6px;
+}
+
+main .MostTrending .container .card img:first-child {
+    width: 100%;
+    border-radius: 6px;
+}
+
+main .MostTrending .container .card h3 {
+    width: 180px;
+    font-size: 18px;
+    line-height: 29px;
+    font-weight: 600;
+}
+
+main .MostTrending .container .card h3 span {
+    color: #025595;
+}
+
+main .MostTrending .container .card .location {
+    margin-top: 30px;
+    display: flex;
+    gap: 10px;
+}
+
+main .MostTrending .container .card .location img {
+    width: 24px;
+    height: 24px;
+}
+
+main .MostTrending .container .card .location p {
+    color: #222222;
+    font-size: 14px;
+    line-height: 20px;
+}
+
+/* ============================== the Best ============================= */
+main .BestRealEstateDeals {
+    padding: 0 4.375rem;
+}
+
+main .BestRealEstateDeals .options ul {
+    gap: 50px;
+}
+
+main .BestRealEstateDeals .options ul li a {
+    color: #222222;
+    font-size: 18px;
+    font-weight: 500;
+    width: 177.5px;
+}
+
+main .BestRealEstateDeals .options ul li a:hover {
+    font-size: larger;
+    color: #025595;
+    border-bottom: 1px solid #025595;
+    padding: 15px;
+}
+
+main .BestRealEstateDeals .homes {
+    margin-top: 41px;
+    display: flex;
+    gap: 31px;
+    flex-wrap: wrap;
+
+}
+
+main .BestRealEstateDeals .homes img {
+    width: 350px;
+    height: 300px;
+    border-radius: 5px;
+}
+
+/* ================================ Footer ================================ */
+footer {
+    padding: 100px 70px 24px;
+    display: flex;
+    flex-direction: column;
+}
+
+footer .up {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 60px;
+}
+
+footer .up .flora {
+    width: 351px;
+}
+
+footer .up .flora img {
+    width: 65px;
+    height: 50px;
+    margin-bottom: 25px;
+}
+
+footer .up .flora p {
+    color: #22222280;
+}
+
+footer .up .service,
+footer .up .about {
+    width: 116px;
+}
+
+footer .up .service,
+footer .up .about .OurLocation {
+    width: 368px;
+}
+
+footer .up ul {
+    flex-direction: column;
+    gap: 20px;
+}
+
+footer .up ul li:first-child {
+    font-size: 20px;
+    font-weight: 700;
+    line-height: 100%;
+    color: #222222;
+}
+
+footer .up .media {
+    display: flex;
+    gap: 16px;
+
+}
+
+footer .down {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+}
+
+footer .down .right {
+    display: flex;
+    gap: 30px;
+}
+
+/* ============================================================================================ */
+/* =================================== Responsive Design ===================================== */
+@media screen and (max-width : 992px) {
+    h1 {
+        font-size: 30px;
+    }
+
+    header {
+        height: 100%;
+        background-position-x: right;
+    }
+
+    header nav .btn {
+        display: block;
+        font-size: 50px;
+
+    }
+
+    header nav .login,
+    header nav ul {
+        display: none;
+    }
+
+    .hero {
+        padding: 80px 0 0 0;
+    }
+
+    .hero h1,
+    .hero p {
+        margin: 0 70px;
+    }
+
+    .hero p {
+        margin-bottom: 35px;
+    }
+
+    .hero .container {
+        max-width: 100%;
+        padding: 20px 0;
+        flex-direction: column;
+        gap: 20px;
+        border-radius: 0;
+        align-items: center;
+
+    }
+
+    .hero .container .card .right h1 {
+        margin: 0;
+    }
+
+    main section {
+        margin: 0;
+    }
+
+    main .HowItWorks .container {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+    }
+
+    main .HouseImg {
+        margin-bottom: 100px;
+    }
+
+    main .HouseImg .content {
+        padding: 0;
+    }
+
+    main .HouseImg .content img {
+        max-width: 100%;
+        border-radius: 0px;
+    }
+
+    main .HouseImg .content .details {
+        align-items: center;
+        max-width: 100%;
+        width: 100%;
+        top: auto;
+        transform: translate(0);
+        bottom: -35%;
+    }
+
+    main .MostTrending .container {
+        gap: 10px;
+        justify-content: center;
+    }
+
+    main .BestRealEstateDeals .options ul li a {
+        font-size: 12px;
+    }
+
+    main .BestRealEstateDeals .options ul {
+        gap: 10px;
+    }
+
+    main .BestRealEstateDeals .options ul li {
+        animation: mymove 10s infinite;
+
+    }
+
+    @keyframes mymove {
+        0% {
+            transform: translate(0, 0);
+        }
+
+        100% {
+            transform: translate(100vw, 0);
+        }
+    }
+
+    main .BestRealEstateDeals .homes {
+        justify-content: center;
+    }
+
+
+    footer,
+    footer .up,
+    footer .down {
+        flex-direction: column;
+        gap: 32px;
+        width: 100%;
+        align-items: center;
+    }
+
+}
